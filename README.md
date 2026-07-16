@@ -163,7 +163,7 @@ See [dev/App.vue](dev/App.vue) for a real world example.
 # Demo
 
 ```shell
-git clone https://github.com/razorness/vue-maplibre-gl.git
+git clone https://github.com/Gleipnir-Technology/vue-maplibre-gl.git
 cd vue-maplibre-gl
 yarn
 yarn dev
